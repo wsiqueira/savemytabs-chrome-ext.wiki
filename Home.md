@@ -1,0 +1,1 @@
+Welcome to the savemytabs-chrome-ext wiki!
