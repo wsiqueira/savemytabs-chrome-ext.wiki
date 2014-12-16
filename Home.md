@@ -9,7 +9,7 @@ In addition to saving the tabs that are open in your browser, Save my Tabs has t
 
 by [SG Web](http://web.sogringagem.com.br/) and [Monteverde](http://lucasmonteverde.com/)
 
-BTC: 1KtWK4DCgtuQUFTk2i5ykxUjyiVLd1azxA
-DOGE: DMFHR9EXW2fCYvXuWhiuoCF3JkiHr5KMkq
+>BTC: 1KtWK4DCgtuQUFTk2i5ykxUjyiVLd1azxA
+>DOGE: DMFHR9EXW2fCYvXuWhiuoCF3JkiHr5KMkq
 
 <a href="http://www.ilovefreesoftware.com/25/featured/save-open-tabs-chrome-5-tab-restore-extensions.html" title="Save Open Tabs In Chrome With 5 Tab Restore Extensions" ><img border="0" src="http://cdn.ilovefreesoftware.com/wp-content/uploads/2011/03/ilovefreesoftware_reviewed_5Star.png"/></a>
